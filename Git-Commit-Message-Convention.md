@@ -33,6 +33,6 @@ footer
 '어떻게'보다 '무엇'을 '왜' 했는지
 
 ### Footer
-- Resolves: #0      : 해결된 이슈 번호
-- See also: #0, #0  : 참고할 이슈 번호
-- Co-authored-by: name <name@mail.com>
+- `Resolves: #0`      : 해결된 이슈 번호
+- `See also: #0, #0`  : 참고할 이슈 번호
+- `Co-authored-by: name <name@mail.com>`
