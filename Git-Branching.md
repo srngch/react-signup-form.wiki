@@ -1,7 +1,7 @@
-- `Main`: Release version
-- `Develop`: Next version
-- `Feature/<Issue_number>`
-- `Hotfix/<Issue_number>`
+- `main`: Release version
+- `develop`: Next version
+- `feature/<Issue_number>`
+- `hotfix/<Issue_number>`
 
 
 ###### Ref.
